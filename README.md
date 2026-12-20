@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Yauheniya Drozd, Data Engineer" width="100%">
+  <img src="header.svg" alt="Yauheniya Drozd, Data Engineer" width="100%">
 </p>
 
 <p align="center">
@@ -78,12 +78,3 @@ A Flask REST API that analyzes Python code quality and gives actionable feedback
 | **DevOps & IaC** | Terraform, ARM templates, Docker, Docker Compose, GitLab CI/CD, GitHub Actions, Azure DevOps, Git, PyTest |
 | **AI & automation** | LangChain, Model Context Protocol (MCP), Claude |
 | **Familiar with** | AWS (S3, Lambda, Step Functions, Athena, Textract), Apache Airflow, dbt, Snowflake |
-
----
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YauheniyaDrozd&show_icons=true&theme=gruvbox&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YauheniyaDrozd&layout=compact&theme=gruvbox&hide_border=true" height="150" />
-</p>
